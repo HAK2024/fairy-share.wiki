@@ -21,3 +21,7 @@ type XXXProps = {
 ``` 
 
 * If you add global usage components, add them to the storybook.
+
+* Testing rule is below
+  * If the feature is crucial for the app, write the test
+  * If the feature is too complicated and hard to test manually, write the test
