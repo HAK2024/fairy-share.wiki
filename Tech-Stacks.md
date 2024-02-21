@@ -12,4 +12,4 @@
 ## Server
 * Express.js with TypeScript
 * PostgreSQL (DB)
-* Docker? (For DB. For Server, if we can)
+* Docker?
