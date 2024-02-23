@@ -14,3 +14,4 @@
 * Express.js with TypeScript
 * PostgreSQL (DB)
 * Docker?
+* nodemon
