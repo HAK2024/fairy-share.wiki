@@ -1,3 +1,20 @@
+## Backend
+* Directory structure : MVP
+
+```
+.
+└── src/
+    ├─ models/
+    ├─ controllers/
+    ├─ routes/
+    ├─ middleware/
+    ├─ config/
+    │  ├─ db/
+    ├─ utils/
+    ├─ types/
+
+```
+
 ## Client
 * Directory structure : Separated by feature
 
