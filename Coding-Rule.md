@@ -4,7 +4,7 @@
 ```
 .
 └── app/
-    ├─ components/
+    ├─ _components/
     │  ├─ elements/
     │  │  ├─ button/
     │  │  │  ├─ Button.tsx
@@ -38,15 +38,15 @@
     │   │   └──  index.ts
     │   ├── create/
     │   │   └── page.tsx
-    ├── hooks/
+    ├── _hooks/
     │   └── use-xxxx.ts
     │   └── index.ts
-    ├── utils/
-    ├── const/
-    ├── providers/
-    ├── constants/
-    ├── types/
-    ├── styles/
+    ├── _utils/
+    ├── _const/
+    ├── _providers/
+    ├── _constants/
+    ├── _types/
+    ├── _styles/
     ├── page.tsx
     ├── layout.tsx
 ```
