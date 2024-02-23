@@ -19,7 +19,7 @@
     │  │  │  ├─ index.ts
     ├── (auth)/
     │   ├── hooks/
-    │   |   └──  use-auth.ts
+    │   |   └──  useAuth.ts
     │   │   ├─ index.ts
     │   ├── components/
     │   |   └──  CreateAccountForm.tsx
@@ -31,7 +31,7 @@
     │       └── page.tsx
     ├── task/
     │   ├── hooks/
-    │   |   └──  use-task-create.ts
+    │   |   └──  useTaskAreate.ts
     │   │   ├─ index.ts
     │   ├── components/
     │   |   └──  TaskForm.tsx
