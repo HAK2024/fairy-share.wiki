@@ -1,11 +1,56 @@
 ## Client
-* Directory structure
+* Directory structure : Separated by feature
 
 ```
-/app
-  /components
-  /layout
+.
+└── app/
+    ├─ components/
+    │  ├─ elements/
+    │  │  ├─ button/
+    │  │  │  ├─ Button.tsx
+    │  │  │  └─ stories/
+    │  │  │  │  └──  Button.stories.tsx
+    │  │  │  ├─ index.ts
+    │  ├─ layouts/
+    │  │  ├─ header/
+    │  │  │  ├─ Header.tsx
+    │  │  │  └─ stories/
+    │  │  │  │  └── Header.stories.tsx
+    │  │  │  ├─ index.ts
+    ├── (auth)/
+    │   ├── hooks/
+    │   |   └──  use-auth.ts
+    │   │   ├─ index.ts
+    │   ├── components/
+    │   |   └──  CreateAccountForm.tsx
+    │   |   └──  LoginForm.tsx
+    │   │   └──  index.ts
+    │   ├── create-account/
+    │   │   └── page.tsx
+    │   └── login/
+    │       └── page.tsx
+    ├── task/
+    │   ├── hooks/
+    │   |   └──  use-task-create.ts
+    │   │   ├─ index.ts
+    │   ├── components/
+    │   |   └──  TaskForm.tsx
+    │   │   └──  index.ts
+    │   ├── create/
+    │   │   └── page.tsx
+    ├── hooks/
+    │   └── use-xxxx.ts
+    │   └── index.ts
+    ├── utils/
+    ├── const/
+    ├── providers/
+    ├── constants/
+    ├── types/
+    ├── styles/
+    ├── page.tsx
+    ├── layout.tsx
 ```
+
 
 * Filename should be camel case `useLoginForm`, but component should be pascal case `LoginForm`.
 
