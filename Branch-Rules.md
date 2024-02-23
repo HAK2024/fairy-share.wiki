@@ -1,4 +1,4 @@
-## Branch Name rule
+## Branch Name
 * feature/T2-user-authentication
 * bugfix/T2-header-styling
 * refactoring/custom-hooks
