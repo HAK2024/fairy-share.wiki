@@ -1,7 +1,7 @@
 ## Client
 * Nest.js App Router
 * TypeScript
-* RadixUI and TailwindCss (UI Library)
+* shadcn/UI and TailwindCss (UI Library)
 * Axios (Fetch API)
 * React Hook Form (If the form is complex. Otherwise we will use Server Action)
 * Zod (Validation)
