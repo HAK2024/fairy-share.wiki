@@ -22,7 +22,7 @@
 .
 └── app/
     ├─ _components/
-    │  ├─ elements/
+    │  ├─ ui/
     │  │  ├─ button/
     │  │  │  ├─ Button.tsx
     │  │  │  └─ stories/
