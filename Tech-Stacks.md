@@ -15,4 +15,4 @@
 * PostgreSQL (DB)
 * Docker?
 * nodemon
-* PostMan
+* Postman
