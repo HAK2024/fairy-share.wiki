@@ -1,9 +1,9 @@
 ## Client
-* Nest.js App Router
+* Nest.js App Router with CSR
 * TypeScript
 * shadcn/UI and TailwindCss (UI Library)
-* Axios (Fetch API)
-* React Hook Form (If the form is complex. Otherwise we will use Server Action)
+* React Query (Fetch API)
+* React Hook Form 
 * Zod (Validation)
 * Storybook
 * Zustand (Stage management)
@@ -11,7 +11,7 @@
 
 
 ## Server
-* Express.js with TypeScript
+* Nest.js
 * PostgreSQL (DB)
 * Docker?
 * nodemon
