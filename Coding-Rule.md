@@ -1,5 +1,10 @@
+## Server
+* Follow Nest.js folder structure
+* Write e2e test 
+* Run lint and format when you push the code.
+
 ## Client
-* Directory structure : Separated by feature
+* Directory structure: Separated by feature
 
 ```
 .
